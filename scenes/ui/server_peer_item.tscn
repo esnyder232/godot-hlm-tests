@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://bu3ogkbpmhwc5"]
+
+[ext_resource type="Script" uid="uid://bd4b8h7i8p3ht" path="res://scenes/ui/server_peer_item.gd" id="1_xgf5n"]
+
+[node name="ServerPeerItem" type="HBoxContainer" unique_id=839209613]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xgf5n")
+
+[node name="LblPeerId" type="Label" parent="." unique_id=1258191122]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Peer: 1234567890"
+horizontal_alignment = 1
+
+[node name="BtnServerPeerDisconnect" type="Button" parent="." unique_id=692024752]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Disconnect
+"
+
+[node name="BtnServerPeerDisconnectForce" type="Button" parent="." unique_id=341257960]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Disconnect Force"

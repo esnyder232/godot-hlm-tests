@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cy7p7wskvnqyl"]
+
+[ext_resource type="Script" uid="uid://cvbgcnkldmcpg" path="res://scenes/ui/client_peer_item.gd" id="1_njimg"]
+
+[node name="ClientPeerItem" type="HBoxContainer" unique_id=1114582415]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_njimg")
+
+[node name="LblPeerId" type="Label" parent="." unique_id=476306231]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Peer: 1234567890"
+horizontal_alignment = 1
